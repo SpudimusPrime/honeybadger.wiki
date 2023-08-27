@@ -10,30 +10,30 @@ To start, [TheWebPleb has a decent video](https://www.youtube.com/watch?v=RrSse5
 
 Walking through TheWebPleb's steps:
 - Download [Git](https://git-scm.com/downloads)
--- If you're running Ubuntu a `sudo apt install git` will get you the same thing.
+    - If you're running Ubuntu a `sudo apt install git` will get you the same thing.
 - Create a folder on your computer for the git to live in.
 - Right Click in the new folder once Git's installed and click open git bash here
--- Ubuntu: Open terminal here
+    - Ubuntu: Open terminal here
 - Type `git clone https://github.com/inductiveautomation/ignition-sdk-examples.git`
 - Download [IntelliJ](https://www.jetbrains.com/idea/download/?section=linux) Community Edition, unless you want to pay for it. Then that's on you bud.
--- Available in the Ubuntu App Store
+    - Available in the Ubuntu App Store
 - Accept the defaults and install.
 - Download and Install [JDK 11](https://www.oracle.com/java/technologies/javase/jdk11-archive-downloads.html)
--- Windows, update your [Environment PATH](https://www.java.com/en/download/help/path.html) variable for this and reboot.
--- Ubuntu, we're quickly approaching the point I gave up on Ubuntu due to my lack of understanding. Good Luck!
+    - Windows, update your [Environment PATH](https://www.java.com/en/download/help/path.html) variable for this and reboot.
+    - Ubuntu, we're quickly approaching the point I gave up on Ubuntu due to my lack of understanding. Good Luck!
 - In the IntelliJ IDE Navigate to your Git directory and if you're still following along with TheWebPleb open the perspective-component project.
 - Trust the Project (if you want to continue.)
--- There's a part in here that he says took a long time, didn't take too long for me (1 minute-ish). Results may vary.
+    - There's a part in here that he says took a long time, didn't take too long for me (1 minute-ish). Results may vary.
 - Open the IntelliJ terminal and run one of the following
--- On Windows `./gradlew.bat buildModule`
--- On Ubuntu `./gradlew.sh buildModule`
---- Never worked for me
+    - On Windows `./gradlew.bat buildModule`
+    - On Ubuntu `./gradlew.sh buildModule`
+        - Never worked for me
 - Unlike his results, it WILL fail. Or it will say it did, but it's just because of the license. Open perspective-component/build and you'll see `RadComponents-unsigned.modl` anyway. It's fine.
 - Open ignition.conf in the editor of your choice, on windows this file is in C:\Program Files\Inductive Automation\Ignition\data\ignition.conf.
 - Add wrapper.java.additional.7=-Dignition.allowunsignedmodules=true
--- The integer doesn't matter according to ignition.
+   - The integer doesn't matter according to ignition.
 - Restart your gateway
--- open terminal and run `C:\Program Files\Inductive Automation\Ignition\gwcmd.bat -r`
+    - open terminal and run `C:\Program Files\Inductive Automation\Ignition\gwcmd.bat -r`
 - Add your modl to your gateway.
 
 This module doesn't add any scripting, just a few new perspective components under the rad components heading.
