@@ -8,6 +8,6 @@ This wiki serves as a repository for my own thoughts. It is primarily focused on
 
 Open to the public because I know ya'll can't resist correcting things, and I'm learning.
 
-[Creating an ignition module]()
+[Creating an ignition module](/Creating-Ignition-Modules)
 
 SpudimusPrime is an Ignition 8.1 Gold Certified integrator, quickly coming to terms with how little they actually know.
