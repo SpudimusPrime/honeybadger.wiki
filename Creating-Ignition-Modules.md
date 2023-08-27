@@ -44,5 +44,6 @@ I'm interested in the scripting aspects of module files.
 When the practice scripting module compiles it is referenced with `system.example.[javaFunctionName]`
 Those are added to the component hook files and are modifiable (.example. could be .murderhornet. for example)
 - need to confirm if that would still work because of the next part
+
 The class files for that are _deep_ in the folder structure, and nothing seems to reference it.
 
