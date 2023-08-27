@@ -39,5 +39,5 @@ Walking through TheWebPleb's steps:
 This module doesn't add any scripting, just a few new perspective components under the rad components heading.
 
 # Things I need to Figure out
->cough<_everything_>/cough<
+ >cough<_everything_>/cough<
 
